@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+- Feature: Add window utils for updating QGIS window title
+
 ## 2.1.2 - 2026-10-03
 
 - Fix: avoiding logging errors in the Python console
